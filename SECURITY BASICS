@@ -1,0 +1,4 @@
+1. Network Security Configuration (Android)
+Android'in varsayılan güvenlik duvarı, şifrelenmemiş (HTTP) trafiğe izin vermez. Biz bu güvenliği kontrollü bir şekilde esneterek sadece kendi backend sunucumuza izin verdik.
+
+Proof (Kanıt): AndroidManifest.xml içine eklediğimiz android:usesCleartextTraffic="true" satırı veya oluşturduğumuz network_security_config.xml dosyası.
